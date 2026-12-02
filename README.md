@@ -7,8 +7,7 @@ and spend outcomes. The question a marketing team actually asks: *what did
 the emails cause, per customer, and for whom did they work?*
 
 Data provenance and verification: [data/SOURCE.md](data/SOURCE.md).
-Full numeric output: [outputs/results.json](outputs/results.json);
-run log: [RUN_LOG.txt](RUN_LOG.txt).
+Full numeric output: [outputs/results.json](outputs/results.json).
 
 ## Design
 
